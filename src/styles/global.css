@@ -1,3 +1,18 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface: #0d1117;
+  --color-panel: #161b22;
+  --color-border: #21262d;
+  --color-muted: #8b949e;
+  --color-red-badge: #2d0f0f;
+  --color-red-text: #f85149;
+  --color-yellow-badge: #2d1f0f;
+  --color-yellow-text: #e3b341;
+  --color-green-badge: #0f2d12;
+  --color-green-text: #3fb950;
+  --color-purple-text: #a371f7;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
