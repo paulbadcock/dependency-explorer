@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-06-04
+
+### Changed
+- Upgraded `react` and `react-dom` 18.3.1 → 19.2.7
+- Upgraded `@types/react` and `@types/react-dom` to React 19 type definitions
+- `@vitejs/plugin-react` held at v4 — v6 requires Vite 8, blocked on Astro upgrading
+
 ## [2.0.0] - 2026-06-04
 
 ### Changed
