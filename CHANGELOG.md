@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-06-04
+
+### Changed
+- Migrated from Tailwind CSS v3 (PostCSS) to Tailwind CSS v4 (Vite plugin); custom theme tokens moved from `tailwind.config.mjs` to a CSS-first `@theme {}` block in `global.css`
+- Upgraded `astro` 6.3.8 → 6.4.4
+- Upgraded `@astrojs/cloudflare` 13.5.5 → 13.6.1
+- Upgraded `@astrojs/react` 5.0.5 → 5.0.7
+- Upgraded `@cloudflare/workers-types` 4.20260527.1 → 4.20260604.1
+- Upgraded `vitest` 4.1.7 → 4.1.8
+- Upgraded `wrangler` 4.95.0 → 4.98.0
+
 ## [1.1.0] - 2026-05-28
 
 ### Added
